@@ -5,3 +5,5 @@ Welcome to the worksharing_dapp wiki!
 "Collaborate Computing: Networking, Applications and Worksharing: 12th International Conference, CollaborateCom 2016, Beijing, China, November 10–11, 2016, Proceedings" has the chapter "E-commerce Blockchain Consensus Mechanism for Supporting High-Throughput and Real-Time Transaction" that may be usefull for payments
 
 public AI: https://stability.ai/
+
+domain knowledge of Computer Science in the form of Knowledge Graph and publications covering the process of integrating domain knowledge on technology, that can be extended generally: https://scholkg.kmi.open.ac.uk/
