@@ -7,3 +7,5 @@ Welcome to the worksharing_dapp wiki!
 public AI: https://stability.ai/
 
 domain knowledge of Computer Science in the form of Knowledge Graph and publications covering the process of integrating domain knowledge on technology, that can be extended generally: https://scholkg.kmi.open.ac.uk/
+
+Knowledge Representation and Logic, include Question Answering: "Handbook of Knowledge Representation"
