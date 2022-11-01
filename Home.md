@@ -13,3 +13,5 @@ public AI: https://stability.ai/
 domain knowledge of Computer Science in the form of Knowledge Graph and publications covering the process of integrating domain knowledge on technology, that can be extended generally: https://scholkg.kmi.open.ac.uk/
 
 Knowledge Representation and Logic, including Question Answering: "Handbook of Knowledge Representation", Elsevier Science, Series: Foundations of Artificial Intelligence 3
+
+good identification may be relevant for service and commercial transactions, one of the ways is integrating mobile devices, biometry and platform: https://medium.datadriveninvestor.com/facial-recognition-8-open-source-tools-to-detect-faces-4ec8e37bfcc6
