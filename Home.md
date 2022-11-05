@@ -1,6 +1,6 @@
 Welcome to the worksharing_dapp wiki!
 
-# text recommendations
+# text recommendations and usefull software
 
 stable coin fully regulated as possible use as payment: https://www.binance.com/en/busd
 
@@ -15,3 +15,5 @@ domain knowledge of Computer Science in the form of Knowledge Graph and publicat
 Knowledge Representation and Logic, including Question Answering: "Handbook of Knowledge Representation", Elsevier Science, Series: Foundations of Artificial Intelligence 3
 
 good identification may be relevant for service and commercial transactions, one of the ways is integrating mobile devices, biometry and platform: https://medium.datadriveninvestor.com/facial-recognition-8-open-source-tools-to-detect-faces-4ec8e37bfcc6
+
+for extracting texts and doing search on documents, part of managing documents: https://medium.com/mlearning-ai/convert-any-type-of-document-to-text-with-apache-tika-using-python-api-ff306c467b3 , https://github.com/facebookresearch/faiss
