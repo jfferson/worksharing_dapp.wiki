@@ -19,3 +19,5 @@ good identification may be relevant for service and commercial transactions, one
 for extracting texts and doing search on documents, part of managing documents: https://medium.com/mlearning-ai/convert-any-type-of-document-to-text-with-apache-tika-using-python-api-ff306c467b3 , https://github.com/facebookresearch/faiss
 
 SERP (Search Engine Response Page) API for automating web searches: https://github.com/serp-spider
+
+some usefull scrappers: https://scrapy.org/ , https://www.crummy.com/software/BeautifulSoup/
