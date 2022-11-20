@@ -24,4 +24,6 @@ some usefull scrappers: https://scrapy.org/ , https://www.crummy.com/software/Be
 
 the Public Ledger: https://www.holochain.org/
 
+a solution for legal status, for overcomming possible blockers and having access to some bureaucratic facility that comes with it: https://opencollective.com/
+
 from those resources what follows is to relate searches and results with some goals, and provide some reasoning about it; providing ways of payment or accounting; providing secure personal identification as a basis for formalizing the economic activities on the platform; and running it without dependency on central servers or cloud infraestructure by relying on Public Ledger Technology, making it more open
