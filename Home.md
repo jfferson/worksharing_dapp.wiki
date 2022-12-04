@@ -26,6 +26,8 @@ the Public Ledger: https://www.holochain.org/
 
 a solution for legal status, for overcomming possible blockers and having access to some bureaucratic facility that comes with it: https://opencollective.com/
 
+markov chains provide simple methods to bring predictability usefull for financial planning: https://mambajl.readthedocs.io/en/latest/
+
 Natural Language Ontology mapping for semantic structures in documents (generation of logic from sentences): "Unified vector space mapping for knowledge representation systems", Dmytro Filatov, et al. , https://arxiv.org/pdf/1502.06124.pdf ; "Commonsense ontology and semantics of natural language", Johannes Dölling, University of Leipzig, https://www.researchgate.net/publication/265240316_Commonsense_ontology_and_semantics_of_natural_language
 
 from those resources what follows is to relate searches and results with some goals, and provide some reasoning about it; providing ways of payment or accounting; providing secure personal identification as a basis for formalizing the economic activities on the platform; and running it without dependency on central servers or cloud infraestructure by relying on Public Ledger Technology, making it more open
