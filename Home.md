@@ -20,8 +20,7 @@ Knowledge Representation and Logic, including Question Answering: "Handbook of K
 
 good identification may be relevant for service and commercial transactions, one of the ways is integrating mobile devices, biometry and platform: https://medium.datadriveninvestor.com/facial-recognition-8-open-source-tools-to-detect-faces-4ec8e37bfcc6
 
-for extracting texts and doing search on documents, part of managing documents: https://medium.com/mlearning-ai/convert-any-type-of-document-to-text-with-apache-tika-using-python-api-ff306c467b3 , https://github.com/facebookresearch/faiss
-
+for extracting texts and doing search on documents, part of managing documents: https://medium.com/mlearning-ai/convert-any-type-of-document-to-text-with-apache-tika-using-python-api-ff306c467b3 , https://github.com/nextapps-de/flexsearch/
 SERP (Search Engine Response Page) API for automating web searches: https://github.com/serp-spider
 
 some usefull scrappers: https://scrapy.org/ , https://www.crummy.com/software/BeautifulSoup/
@@ -35,3 +34,5 @@ markov chains provide simple methods to bring predictability usefull for financi
 Natural Language Ontology mapping for semantic structures in documents (generation of logic from sentences): "Unified vector space mapping for knowledge representation systems", Dmytro Filatov, et al. , https://arxiv.org/pdf/1502.06124.pdf ; "Commonsense ontology and semantics of natural language", Johannes Dölling, University of Leipzig, https://www.researchgate.net/publication/265240316_Commonsense_ontology_and_semantics_of_natural_language
 
 from those resources what follows is to relate searches and results with some goals, and provide some reasoning about it; providing ways of payment or accounting; providing secure personal identification as a basis for formalizing the economic activities on the platform; and running it without dependency on central servers or cloud infraestructure by relying on Public Ledger Technology, making it more open
+
+some more tools for knowledge organization: https://obsidian.md/ , https://github.com/ontologyportal/
