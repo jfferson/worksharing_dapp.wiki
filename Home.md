@@ -20,7 +20,7 @@ Knowledge Representation and Logic, including Question Answering: "Handbook of K
 
 good identification may be relevant for service and commercial transactions, one of the ways is integrating mobile devices, biometry and platform: https://medium.datadriveninvestor.com/facial-recognition-8-open-source-tools-to-detect-faces-4ec8e37bfcc6
 
-finnaly on actual implementation of biometrics on blockchain: [A Decentralized IIoT Identity Framework based on Self-Sovereign Identity using Blockchain](https://core.ac.uk/works/134604714) , [A. Dixit](https://core.ac.uk/search?q=authors:(Dixit,%20A.))[M. Rajarajan](https://core.ac.uk/search?q=authors:(Rajarajan,%20M.))[M. Smith-Creasey](https://core.ac.uk/search?q=authors:(Smith-Creasey,%20M.)) , Institute of Electrical and Electronics Engineers (IEEE), 2022
+finnaly on actual implementation of biometrics on blockchain: [A Decentralized IIoT Identity Framework based on Self-Sovereign Identity using Blockchain](https://core.ac.uk/works/134604714) , [A. Dixit](https://core.ac.uk/search?q=authors:(Dixit,%20A.)) , [M. Rajarajan](https://core.ac.uk/search?q=authors:(Rajarajan,%20M.)) , [M. Smith-Creasey](https://core.ac.uk/search?q=authors:(Smith-Creasey,%20M.)) , Institute of Electrical and Electronics Engineers (IEEE), 2022
 
 for extracting texts and doing search on documents, part of managing documents: https://medium.com/mlearning-ai/convert-any-type-of-document-to-text-with-apache-tika-using-python-api-ff306c467b3 , https://github.com/nextapps-de/flexsearch/
 SERP (Search Engine Response Page) API for automating web searches: https://github.com/serp-spider
