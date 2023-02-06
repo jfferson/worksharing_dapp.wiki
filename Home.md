@@ -29,6 +29,8 @@ some tools for identity on blockchain: https://101blockchains.com/digital-identi
 for extracting texts and doing search on documents, part of managing documents: https://medium.com/mlearning-ai/convert-any-type-of-document-to-text-with-apache-tika-using-python-api-ff306c467b3 , https://github.com/nextapps-de/flexsearch/
 SERP (Search Engine Response Page) API for automating web searches: https://github.com/serp-spider
 
+right now the following software is not production ready, but anyway it does provide concurrent execution logic on top of casper blockchain, which is very usefull: https://github.com/rchain/rchain
+
 some usefull scrappers: https://scrapy.org/ , https://www.crummy.com/software/BeautifulSoup/
 
 the Public Ledger: https://www.holochain.org/
