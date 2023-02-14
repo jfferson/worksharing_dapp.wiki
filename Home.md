@@ -26,7 +26,9 @@ finnaly on actual implementation of biometrics on blockchain: [A Decentralized I
 
 some tools for identity on blockchain: https://101blockchains.com/digital-identity/#7
 
-for extracting texts and doing search on documents, part of managing documents: https://medium.com/mlearning-ai/convert-any-type-of-document-to-text-with-apache-tika-using-python-api-ff306c467b3 , https://github.com/nextapps-de/flexsearch/
+SDK with diverse common utilities for mobile development and useful for building multiplatform apps in general, https://expo.dev/
+
+for extracting texts and doing search on documents, part of managing documents: https://medium.com/mlearning-ai/convert-any-type-of-document-to-text-with-apache-tika-using-python-api-ff306c467b3 , https://lyrasearch.io/
 SERP (Search Engine Response Page) API for automating web searches: https://github.com/serp-spider
 
 right now the following software is not production ready, but anyway it does provide concurrent execution logic on top of casper blockchain, which is very usefull: https://github.com/rchain/rchain
