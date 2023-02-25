@@ -4,7 +4,7 @@ Welcome to the worksharing_dapp wiki!
 
 ~~stable coin fully regulated as possible use as payment: https://www.binance.com/en/busd~~ (it was already not my primary approach for payments, and the FTX bubble raised further concerns, it is better to just use some of the technology for accounting instead, with the trading part which makes them coins eliminated, then use that design for controlling the services; work and commerce requires enough security)
 
-a repository citing some interesting projects and infraestructure for collaborative computing, https://github.com/2gatherproject/decentralized-social-apps-guide
+a repository citing some interesting projects and infraestructure for collaborative computing, https://github.com/2gatherproject/decentralized-social-apps-guide; some central lightweight infraestructures found for p2p were https://yggdrasil-network.github.io/ , https://our.status.im/waku-decentralized-communication-for-web3/ , https://www.oasislabs.com/ , https://github.com/orbitdb/orbit-db , https://minaprotocol.com/ , https://libp2p.io/ , https://github.com/holepunchto/hyperswarm , https://github.com/amark/gun 
 
 an exception can be made for digital yuan, in the form of ECNY, as it is being officially developed by the chinese central bank, however it would be one of the options for payment authority (as in "E-commerce Blockchain Consensus Mechanism for Supporting High-Throughput and Real-Time Transaction"), with the only exception that this one would work as regular coin. Along the time other coins likely will follow the same path as the digital Yuan, but for now it stands as it is; https://ecnydigitalyuan.com/
 
