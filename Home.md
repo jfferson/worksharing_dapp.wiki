@@ -6,6 +6,8 @@ Welcome to the worksharing_dapp wiki!
 
 a repository citing some interesting projects and infraestructure for collaborative computing, https://github.com/2gatherproject/decentralized-social-apps-guide; some central lightweight infraestructures found for p2p were https://yggdrasil-network.github.io/ , https://our.status.im/waku-decentralized-communication-for-web3/ , https://www.oasislabs.com/ , https://github.com/orbitdb/orbit-db , https://minaprotocol.com/ , https://libp2p.io/ , https://github.com/holepunchto/hyperswarm , https://github.com/amark/gun 
 
+some more tools for descentralization: https://github.com/gdamdam/awesome-decentralized-web
+
 an exception can be made for digital yuan, in the form of ECNY, as it is being officially developed by the chinese central bank, however it would be one of the options for payment authority (as in "E-commerce Blockchain Consensus Mechanism for Supporting High-Throughput and Real-Time Transaction"), with the only exception that this one would work as regular coin. Along the time other coins likely will follow the same path as the digital Yuan, but for now it stands as it is; https://ecnydigitalyuan.com/
 
 article about supply chain finance on Blockchain for small and medium enterprises (while I was searching for the accounting issue above): https://www.mdpi.com/1099-4300/22/1/95/pdf?version=1578910825
