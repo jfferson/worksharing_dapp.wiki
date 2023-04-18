@@ -16,6 +16,8 @@ article about supply chain finance on Blockchain for small and medium enterprise
 
 some feeless distributed public ledger: https://www.publish0x.com/investorrepublic/8-feeless-cryptocurrencies-you-need-to-know-about-xmmywqm
 
+portable AI tensor library: https://plaidml.github.io/plaidml/
+
 public AI: https://stability.ai/
 
 domain knowledge of Computer Science in the form of Knowledge Graph and publications covering the process of integrating domain knowledge on technology, that can be extended generally: https://scholkg.kmi.open.ac.uk/
