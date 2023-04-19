@@ -22,6 +22,8 @@ public AI: https://stability.ai/
 
 open source chat AI: https://huggingface.co/togethercomputer/Pythia-Chat-Base-7B
 
+generative AI for formulas: https://ai-descartes.github.io/
+
 domain knowledge of Computer Science in the form of Knowledge Graph and publications covering the process of integrating domain knowledge on technology, that can be extended generally: https://scholkg.kmi.open.ac.uk/
 
 Knowledge Representation and Logic, including Question Answering: "Handbook of Knowledge Representation", Elsevier Science, Series: Foundations of Artificial Intelligence 3
