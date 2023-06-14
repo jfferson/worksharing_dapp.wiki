@@ -47,6 +47,8 @@ SDK with diverse common utilities for mobile development and useful for building
 for extracting texts and doing search on documents, part of managing documents: https://medium.com/mlearning-ai/convert-any-type-of-document-to-text-with-apache-tika-using-python-api-ff306c467b3 , https://nextapps-de.github.io/flexsearch/
 SERP (Search Engine Response Page) API for automating web searches: https://github.com/serp-spider or https://github.com/deedy5/duckduckgo_search
 
+good solution for indexing, supplementing search: https://github.com/spyglass-search/spyglass
+
 right now the following software is not production ready, but anyway it does provide concurrent execution logic on top of casper blockchain, which is very usefull: https://github.com/rchain/rchain
 
 some usefull scrappers: https://scrapy.org/ , https://www.crummy.com/software/BeautifulSoup/
