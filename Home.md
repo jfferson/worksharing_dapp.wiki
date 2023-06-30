@@ -26,6 +26,8 @@ open source chat AI: https://huggingface.co/togethercomputer/Pythia-Chat-Base-7B
 
 generative AI for formulas: https://ai-descartes.github.io/
 
+on the issue of alignment: https://www.conjecture.dev/
+
 for proof search in the Agda language and integrating prolog features within Agda itself: https://github.com/wenkokke/AutoInAgda and https://link.springer.com/chapter/10.1007/978-3-319-19797-5_14
 
 service for GPU renting: https://www.runpod.io/
