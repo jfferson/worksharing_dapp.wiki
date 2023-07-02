@@ -30,6 +30,8 @@ on the issue of alignment: https://www.conjecture.dev/
 
 for proof search in the Agda language and integrating prolog features within Agda itself: https://github.com/wenkokke/AutoInAgda and https://link.springer.com/chapter/10.1007/978-3-319-19797-5_14
 
+integrating ATP on Agda: https://eprints.whiterose.ac.uk/43344/2/nasafm11_front.pdf
+
 service for GPU renting: https://www.runpod.io/
 
 domain knowledge of Computer Science in the form of Knowledge Graph and publications covering the process of integrating domain knowledge on technology, that can be extended generally: https://scholkg.kmi.open.ac.uk/
