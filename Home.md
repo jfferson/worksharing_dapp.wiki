@@ -22,7 +22,9 @@ portable AI tensor library: https://plaidml.github.io/plaidml/
 
 public AI: https://stability.ai/
 
-open source chat AI: https://huggingface.co/togethercomputer/Pythia-Chat-Base-7B
+foss online chatbot service: https://gpt-gm.h2o.ai/
+
+open source chat AI: https://huggingface.co/togethercomputer/Pythia-Chat-Base-7B or https://github.com/h2oai/h2ogpt
 
 generative AI for formulas: https://ai-descartes.github.io/
 
