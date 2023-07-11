@@ -24,6 +24,8 @@ public AI: https://stability.ai/
 
 foss online chatbot service: https://gpt-gm.h2o.ai/
 
+a conversation I had with the h2o chatbot service about e-procurement: https://gpt-gm.h2o.ai/r/A7srQ8E
+
 open source chat AI: https://huggingface.co/togethercomputer/Pythia-Chat-Base-7B or https://github.com/h2oai/h2ogpt
 
 generative AI for formulas: https://ai-descartes.github.io/
