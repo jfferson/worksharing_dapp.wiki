@@ -38,6 +38,8 @@ integrating ATP on Agda: https://eprints.whiterose.ac.uk/43344/2/nasafm11_front.
 
 service for GPU renting: https://www.runpod.io/
 
+for federated learning on blockchain: https://link.springer.com/content/pdf/10.1007/s10462-022-10271-9.pdf
+
 domain knowledge of Computer Science in the form of Knowledge Graph and publications covering the process of integrating domain knowledge on technology, that can be extended generally: https://scholkg.kmi.open.ac.uk/
 
 Knowledge Representation and Logic, including Question Answering: "Handbook of Knowledge Representation", Elsevier Science, Series: Foundations of Artificial Intelligence 3
