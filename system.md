@@ -7,3 +7,5 @@
 ## knowledge system
 
 ## user interface
+
+## suggestion of new protocol for distributed ledger
