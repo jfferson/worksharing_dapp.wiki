@@ -1,5 +1,14 @@
 ## architecture
 
+### basic level network model for service provision
+
+adding more complexity, related to more complex services, would require a different model, however for the most basic level it is assumed that the low computational requirements it only necessary that:
+
+* the network involves both service providers and clients and nodes for both are setup on registration, third parties are welcomed but negotiating computational resource is an unnecessary burden
+* involved scores and the displaying of that content and association must be on blockchain consensus
+* a separate web service, involving just a pair of service provider and client is kickstarted after they reach accord
+* in the end, the client, by a locally running process connected to the blockchain, is provided with the option of giving score and opinion, to be recorded on the chain
+
 ## payments
 
 ## identification for services
