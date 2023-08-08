@@ -8,6 +8,7 @@ adding more complexity, related to more complex services, would require a differ
 * involved scores and the displaying of that content and association must be on blockchain consensus
 * a separate web service, involving just a pair of service provider and client is kickstarted after they reach accord
 * in the end, the client or provider, by a locally running process connected to the blockchain, are provided with the option of giving score and opinion to the other side, to be recorded on the chain
+* further levels for service provision could also be advertised through this network
 
 ## payments
 
