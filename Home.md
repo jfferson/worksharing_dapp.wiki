@@ -20,6 +20,8 @@ some feeless distributed public ledger: https://www.publish0x.com/investorrepubl
 
 portable AI tensor library: https://plaidml.github.io/plaidml/
 
+some ML infraestructure: https://github.com/huggingface/candle , https://juliapackages.com/p/ignite
+
 public AI: https://stability.ai/
 
 foss online chatbot service: https://gpt-gm.h2o.ai/
