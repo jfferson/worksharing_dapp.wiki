@@ -26,4 +26,4 @@ In conclusion it could be possible to offer rewards not only based on already ex
 
 ### information for accounting based on execution
 
-the Rust language includes support for instrumentation based coverage as described in https://doc.rust-lang.org/rustc/instrument-coverage.html , that can be used for counting the completion of functions, that information will have a central role on regulating the contracts as a ballast for the currency
+the Rust language includes support for instrumentation based coverage as described in https://doc.rust-lang.org/rustc/instrument-coverage.html , that can be used for counting the completion of functions, that information will have a central role on regulating the contracts as a ballast for the currency. The value for those completions will be based on democratic consensus and will be provided interfaces for configuration and testing before reaching release stage
