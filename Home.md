@@ -34,6 +34,10 @@ generative AI for formulas: https://ai-descartes.github.io/
 
 on the issue of alignment: https://www.conjecture.dev/
 
+AI useful for open human computer interaction: https://github.com/joonspk-research/generative_agents
+
+AI useful for relating research according to utilized components: https://huggingface.co/RJuro/SciNERTopic
+
 for proof search in the Agda language and integrating prolog features within Agda itself: https://github.com/wenkokke/AutoInAgda and https://link.springer.com/chapter/10.1007/978-3-319-19797-5_14
 
 integrating ATP on Agda: https://eprints.whiterose.ac.uk/43344/2/nasafm11_front.pdf
