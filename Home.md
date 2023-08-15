@@ -10,6 +10,8 @@ some more tools for descentralization: https://github.com/gdamdam/awesome-decent
 
 if you have reasons and need a help for developing your own blockchain: https://substrate.io/
 
+some usefull projects on substrate: https://zcloak.network/ , https://www.subsquid.io/ , https://skye.kiwi/ , https://runtimeverification.com/ , https://www.peaq.network/#why
+
 an exception can be made for digital yuan, in the form of ECNY, as it is being officially developed by the chinese central bank, however it would be one of the options for payment authority (as in "E-commerce Blockchain Consensus Mechanism for Supporting High-Throughput and Real-Time Transaction"), with the only exception that this one would work as regular coin. Along the time other coins likely will follow the same path as the digital Yuan, but for now it stands as it is; https://ecnydigitalyuan.com/
 
 article about supply chain finance on Blockchain for small and medium enterprises (while I was searching for the accounting issue above): https://www.mdpi.com/1099-4300/22/1/95/pdf?version=1578910825
