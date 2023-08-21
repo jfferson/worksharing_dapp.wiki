@@ -56,6 +56,8 @@ Knowledge Representation and Logic, including Question Answering: "Handbook of K
 
 verification of neural networks, for enhanced security: https://arxiv.org/pdf/2109.10317.pdf
 
+on epistemology: "Dynamis: Ontology of the Incommensurable; Volume 9", "Model-Based Reasoning in Science and Technology: Abduction, Logic, and Computational Discovery; Studies in Computational Intelligence", "Community Informatics Design Applied to Digital Social Systems: Communicational Foundations, Theories and Methodologies; Translational Systems Sciences, Volume 12"
+
 good identification may be relevant for service and commercial transactions, one of the ways is integrating mobile devices, biometry and platform: https://medium.datadriveninvestor.com/facial-recognition-8-open-source-tools-to-detect-faces-4ec8e37bfcc6
 
 finnaly on actual implementation of biometrics on blockchain: [A Decentralized IIoT Identity Framework based on Self-Sovereign Identity using Blockchain](https://core.ac.uk/works/134604714) , [A. Dixit](https://core.ac.uk/search?q=authors:(Dixit,%20A.)) , [M. Rajarajan](https://core.ac.uk/search?q=authors:(Rajarajan,%20M.)) , [M. Smith-Creasey](https://core.ac.uk/search?q=authors:(Smith-Creasey,%20M.)) , Institute of Electrical and Electronics Engineers (IEEE), 2022
