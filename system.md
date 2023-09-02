@@ -27,3 +27,12 @@ In conclusion it could be possible to offer rewards not only based on already ex
 ### information for accounting based on execution
 
 the Rust language includes support for instrumentation based coverage as described in https://doc.rust-lang.org/rustc/instrument-coverage.html , that can be used for counting the completion of functions, that information will have a central role on regulating the contracts as a ballast for the currency. The value for those completions will be based on democratic consensus and will be provided interfaces for configuration and testing before reaching release stage
+
+## private forum
+
+a first step for developing a private p2p forum and other apps could be integration of briar and the gun protocol, bellow is possibly (bot message) some information I received about how it could be achieved
+
+"<avon> Briar's built on a sync protocol called Bramble which can be used to make p2p apps utilizing the encryption layer and contact system Briar uses. A good starting point would probably be to check out Bramble's documentation: 
+https://code.briarproject.org/briar/briar-spec/-/tree/master/
+
+Also, Bramble abstracts away the actual transport layer that you use, and allows for transport "plugins" to be added. If you're looking to add Gun networking to bramble you can take a look at how the other transport plugins work for inspiration: https://code.briarproject.org/briar/briar/-/tree/master/bramble-java/src/main/java/org/briarproject/bramble/plugin"
