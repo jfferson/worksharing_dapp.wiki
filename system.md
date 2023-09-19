@@ -36,3 +36,7 @@ a first step for developing a private p2p forum and other apps could be integrat
 https://code.briarproject.org/briar/briar-spec/-/tree/master/
 
 Also, Bramble abstracts away the actual transport layer that you use, and allows for transport "plugins" to be added. If you're looking to add Gun networking to bramble you can take a look at how the other transport plugins work for inspiration: https://code.briarproject.org/briar/briar/-/tree/master/bramble-java/src/main/java/org/briarproject/bramble/plugin"
+
+## about development and colaboration
+
+an integration of tree-sitter and sigma can be useful for program comprehension, a start could be focused on function names, the part of converting the names for use on the ontology is more or less resolved
