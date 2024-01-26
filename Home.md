@@ -46,7 +46,7 @@ for proof search in the Agda language and integrating prolog features within Agd
 
 integrating ATP on Agda: https://eprints.whiterose.ac.uk/43344/2/nasafm11_front.pdf
 
-some tools and research useful for a code comprehension workflow: the [agda](https://agda.readthedocs.io/en/v2.6.4/) language itself, sigmakee, [semantic](https://blog.codenamev.com/the-code-behind-github-code-navigation/) and https://jyx.jyu.fi/bitstream/handle/123456789/18555/9789513932527.pdf;sequence=1
+some tools and research useful for a code comprehension workflow: the [agda](https://agda.readthedocs.io/en/v2.6.4/) and [rascal](https://www.rascal-mpl.org/) languages, sigmakee, [semantic](https://blog.codenamev.com/the-code-behind-github-code-navigation/) , https://jyx.jyu.fi/bitstream/handle/123456789/18555/9789513932527.pdf;sequence=1 and https://arxiv.org/abs/1107.0064
 
 service for GPU renting: https://www.runpod.io/
 
