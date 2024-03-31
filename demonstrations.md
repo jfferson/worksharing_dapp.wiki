@@ -32,7 +32,7 @@ To display the dependencies using logical operators, let's break down "the cat a
 
 ## with formal grammar
 
->>> display the dependencies, associating the terms and also associate the resulting dependent phrases with each others, from the following phrase "the cat ate the
+\>\>\> display the dependencies, associating the terms and also associate the resulting dependent phrases with each others, from the following phrase "the cat ate the
 ...  rat". After breaking the phrase into its constituent parts, in order to ensure the safe computation of the dependencies you should build a formal grammar for 
 ... the described semantic elements especiffic for the context of this given phrase and that computes how the words on that phrase relate to the types of that form
 ... al grammar; then use that formal grammar to compute an Abstract Syntax Tree from that phrase and use that Abstract Syntax Tree to correct any erros you may hav
