@@ -114,3 +114,47 @@ Using this grammar, we can build a tree representation of the phrase:
 ```
 From this tree, we can see that "ate" requires two arguments, so our initial assumption of it being a simple intransitive verb was incorrect. With the new 
 information from the grammar, we can correctly interpret the phrase as "The cat ate the rat".
+
+# demonstration of dependency extraction using [ openhermes-2-mistral-7b.Q5_0.gguf ](https://huggingface.co/TheBloke/OpenHermes-2-Mistral-7B-GGUF) model
+
+\>\>\> display the dependencies from the phrase "the cat ate the rat", , in order to ensure the safe computation of the dependencies you should build a formal grammar
+...  for the described semantic elements especiffic for the context of this given phrase and that computes how the words on that phrase relate to the types of that
+...  formal grammar; then use that formal grammar to compute an Abstract Syntax Tree from that phrase and use that Abstract Syntax Tree to correct any erros you ma
+... y have on your interpretation of the phrase; then explain, if any, your errors and give your answer
+To ensure safe computation of dependencies in the phrase "the cat ate the rat," we can create a formal grammar with semantic elements specific for this 
+context. The formal grammar would look like this:
+
+```
+S -> NP VP
+NP -> Det N
+VP -> V NP
+Det -> [the]
+N -> [cat | rat]
+V -> [ate]
+```
+
+Here, S represents the sentence structure, NP stands for noun phrase (subject), and VP represents verb phrase (predicate). We have two non-terminals: Det 
+(determiner) and N (noun). The grammar ensures that there is one determiner, one noun, and one verb in a well-formed sentence.
+
+Using this formal grammar, we can build an Abstract Syntax Tree for the phrase "the cat ate the rat":
+
+```
+  S
+   |
+Noun Phrase  Verb Phrase
+|          |
+Det       N V
+|         |
+the    cat ate
+|         |
+the     rat
+```
+
+The Abstract Syntax Tree shows that the subject is "the cat" and the predicate is "ate the rat." The dependencies can be extracted from this tree as follows:
+
+1. The cat (subject) - ate (verb) - the rat (object).
+2. The cat (subject) - the rat (direct object) - ate (verb).
+3. The rat (object) - the cat (agent) - ate (verb).
+
+As we have a well-formed sentence, there are no errors in our interpretation of the phrase.
+
