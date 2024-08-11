@@ -81,6 +81,8 @@ right now the following software is not production ready, but anyway it does pro
 
 some usefull scrappers: https://scrapy.org/ , https://www.crummy.com/software/BeautifulSoup/
 
+ai tools for scrapping (credits to LLMs for devs yt channel): https://www.firecrawl.dev/, https://jina.ai/reader/, https://github.com/ScrapeGraphAI/Scrapegraph-ai
+
 the Public Ledger: https://www.holochain.org/
 
 a solution for legal status, for overcomming possible blockers and having access to some bureaucratic facility that comes with it: https://opencollective.com/
