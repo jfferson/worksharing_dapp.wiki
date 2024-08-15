@@ -51,6 +51,7 @@ some tools and research useful for a code comprehension workflow: the [agda](htt
 an API recommender: [focus](https://mdegroup.github.io/FOCUS-Appendix/install.html) , https://arxiv.org/pdf/2102.07508.pdf
 
 service for GPU renting: https://www.runpod.io/
+free tier compute for language models: https://lightning.ai/
 
 for federated learning on blockchain: https://link.springer.com/content/pdf/10.1007/s10462-022-10271-9.pdf
 
