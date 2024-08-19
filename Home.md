@@ -53,6 +53,8 @@ an API recommender: [focus](https://mdegroup.github.io/FOCUS-Appendix/install.ht
 service for GPU renting: https://www.runpod.io/
 free tier compute for language models: https://lightning.ai/
 
+online reinforcement learning from human feedback (RLHF): https://github.com/RLHFlow/Online-RLHF
+
 for federated learning on blockchain: https://link.springer.com/content/pdf/10.1007/s10462-022-10271-9.pdf
 
 domain knowledge of Computer Science in the form of Knowledge Graph and publications covering the process of integrating domain knowledge on technology, that can be extended generally: https://scholkg.kmi.open.ac.uk/
