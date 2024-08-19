@@ -54,6 +54,7 @@ service for GPU renting: https://www.runpod.io/
 free tier compute for language models: https://lightning.ai/
 
 online reinforcement learning from human feedback (RLHF): https://github.com/RLHFlow/Online-RLHF
+benchmarks, datasets and other stuff for LLMs: https://github.com/codefuse-ai/Awesome-Code-LLM?tab=readme-ov-file
 
 for federated learning on blockchain: https://link.springer.com/content/pdf/10.1007/s10462-022-10271-9.pdf
 
