@@ -98,3 +98,5 @@ Natural Language Ontology mapping for semantic structures in documents (generati
 some more tools for knowledge organization: https://www.zettlr.com/ , https://github.com/ontologyportal/ , https://intlekt.io/ieml/
 
 from those resources what follows is to relate searches and results with some goals, and provide some reasoning about it; providing ways of payment or accounting; providing secure personal identification as a basis for formalizing the economic activities on the platform; and running it without dependency on central servers or cloud infraestructure by relying on Public Ledger Technology, making it more open
+
+about user experience: https://uxmethods.org/
