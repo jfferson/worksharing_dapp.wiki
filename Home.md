@@ -95,6 +95,11 @@ markov chains provide simple methods to bring predictability usefull for financi
 
 Natural Language Ontology mapping for semantic structures in documents (generation of logic from sentences): "Unified vector space mapping for knowledge representation systems", Dmytro Filatov, et al. , https://arxiv.org/pdf/1502.06124.pdf ; "Commonsense ontology and semantics of natural language", Johannes Dölling, University of Leipzig, https://www.researchgate.net/publication/265240316_Commonsense_ontology_and_semantics_of_natural_language
 
+some applied linguistic theory: Semantics Foundations, History and Methods (Klaus von Heusinger, Claudia Maienborn etc.); Complicated Methods of Logical Analysis Based on Simple Mathematics (Boris Kulik, Alexander Fridman); Language, Form, and Logic In Pursuit of Natural Logics Holy Grail (Peter Ludlow, Sašo Živanović); Yannis Haralambous - A Course in Natural Language Processing (2024, Springer); Studies in Linguistics and Philosophy,98 (editors: Stergios Chatzikyriakidis, Zhaohui Luo); [Studies in Computational Intelligence, 1081] Roussanka Loukanova, Peter LeFanu Lumsdaine, Reinhard Muskens - Logic and Algorithms in Computational Linguistics 2021 (LACompLing2021) (2023, Springer); In Contradiction A Study of the Transconsistent (Graham Priest); An Introduction to Lexical Semantics A Formal Approach to Word Meaning and its Composition (EunHee Lee) (Z-Library); Formal Semantics in Modern Type Theories (Stergios Chatzikyriakidis, Zhaohui Luo); Categories and Types
+in Logic, Language,and Physics: Essays Dedicated to Jim Lambek on the Occasion of His 90th Birthday; NLTK Essentials Build cool NLP and machine learning applications using NLTK and other Python libraries (Nitin Hardeniya)
+
+algorithms: Clever Algorithms Nature-Inspired Programming Recipes (Jason Brownlee)
+
 some more tools for knowledge organization: https://www.zettlr.com/ , https://github.com/ontologyportal/ , https://intlekt.io/ieml/
 
 from those resources what follows is to relate searches and results with some goals, and provide some reasoning about it; providing ways of payment or accounting; providing secure personal identification as a basis for formalizing the economic activities on the platform; and running it without dependency on central servers or cloud infraestructure by relying on Public Ledger Technology, making it more open
