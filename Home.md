@@ -60,7 +60,7 @@ for federated learning on blockchain: https://link.springer.com/content/pdf/10.1
 
 domain knowledge of Computer Science in the form of Knowledge Graph and publications covering the process of integrating domain knowledge on technology, that can be extended generally: https://scholkg.kmi.open.ac.uk/
 
-about generation of knowledge graphs: https://github.com/danilo-dessi/skg , https://link.springer.com/content/pdf/10.1007/s10115-022-01826-x.pdf , https://www.cell.com/heliyon/pdf/S2405-8440(24)08510-4.pdf
+about generation of knowledge graphs: https://github.com/danilo-dessi/skg ; https://link.springer.com/content/pdf/10.1007/s10115-022-01826-x.pdf ; https://www.cell.com/heliyon/pdf/S2405-8440(24)08510-4.pdf ; from "Semantic AI on Knowledge Graphs (CRC Press)", https://github.com/meganpowers1/SemanticNaturalLanguageProcessingforKnowledgeGraphsCreation
 
 Knowledge Representation and Logic, including Question Answering: "Handbook of Knowledge Representation", Elsevier Science, Series: Foundations of Artificial Intelligence 3
 
@@ -94,8 +94,6 @@ a solution for legal status, for overcomming possible blockers and having access
 markov chains provide simple methods to bring predictability usefull for financial planning: https://mambajl.readthedocs.io/en/latest/
 
 Natural Language Ontology mapping for semantic structures in documents (generation of logic from sentences): "Unified vector space mapping for knowledge representation systems", Dmytro Filatov, et al. , https://arxiv.org/pdf/1502.06124.pdf ; "Commonsense ontology and semantics of natural language", Johannes Dölling, University of Leipzig, https://www.researchgate.net/publication/265240316_Commonsense_ontology_and_semantics_of_natural_language
-
-tool for knowledge graph creation described on "Semantic AI on Knowledge Graphs (CRC Press)": https://github.com/meganpowers1/SemanticNaturalLanguageProcessingforKnowledgeGraphsCreation
 
 some applied linguistic theory: Semantics Foundations, History and Methods (Klaus von Heusinger, Claudia Maienborn etc.); Complicated Methods of Logical Analysis Based on Simple Mathematics (Boris Kulik, Alexander Fridman); Language, Form, and Logic In Pursuit of Natural Logics Holy Grail (Peter Ludlow, Sašo Živanović); Yannis Haralambous - A Course in Natural Language Processing (2024, Springer); Studies in Linguistics and Philosophy,98 (editors: Stergios Chatzikyriakidis, Zhaohui Luo); [Studies in Computational Intelligence, 1081] Roussanka Loukanova, Peter LeFanu Lumsdaine, Reinhard Muskens - Logic and Algorithms in Computational Linguistics 2021 (LACompLing2021) (2023, Springer); In Contradiction A Study of the Transconsistent (Graham Priest); An Introduction to Lexical Semantics A Formal Approach to Word Meaning and its Composition (EunHee Lee) (Z-Library); Formal Semantics in Modern Type Theories (Stergios Chatzikyriakidis, Zhaohui Luo); Categories and Types
 in Logic, Language,and Physics: Essays Dedicated to Jim Lambek on the Occasion of His 90th Birthday; NLTK Essentials Build cool NLP and machine learning applications using NLTK and other Python libraries (Nitin Hardeniya)
