@@ -93,7 +93,7 @@ a solution for legal status, for overcomming possible blockers and having access
 
 markov chains provide simple methods to bring predictability usefull for financial planning: https://mambajl.readthedocs.io/en/latest/
 
-about word groups of sentences, typology and beyound: https://towardsdatascience.com/exploring-nlp-concepts-using-apache-opennlp-4d59c3cac8 ; https://github.com/uiuc-focal-lab/syncode ; https://stanfordnlp.github.io/stanza/constituency.html
+about word groups of sentences, typology and beyound: https://towardsdatascience.com/exploring-nlp-concepts-using-apache-opennlp-4d59c3cac8 ; https://stanfordnlp.github.io/stanza/constituency.html
 
 Natural Language Ontology mapping for semantic structures in documents (generation of logic from sentences): "Unified vector space mapping for knowledge representation systems", Dmytro Filatov, et al. , https://arxiv.org/pdf/1502.06124.pdf ; "Commonsense ontology and semantics of natural language", Johannes Dölling, University of Leipzig, https://www.researchgate.net/publication/265240316_Commonsense_ontology_and_semantics_of_natural_language
 
