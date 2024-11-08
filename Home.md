@@ -65,6 +65,7 @@ domain knowledge of Computer Science in the form of Knowledge Graph and publicat
 about generation of knowledge graphs: https://github.com/danilo-dessi/skg ; https://link.springer.com/content/pdf/10.1007/s10115-022-01826-x.pdf ; https://www.cell.com/heliyon/pdf/S2405-8440(24)08510-4.pdf ; from "Semantic AI on Knowledge Graphs (CRC Press)", https://github.com/meganpowers1/SemanticNaturalLanguageProcessingforKnowledgeGraphsCreation
 
 julia packages for handling graphs: https://juliagraphs.org/
+for persistence with graph on julia: https://juliapackages.com/p/typedbclient
 
 Knowledge Representation and Logic, including Question Answering: "Handbook of Knowledge Representation", Elsevier Science, Series: Foundations of Artificial Intelligence 3
 
