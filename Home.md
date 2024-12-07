@@ -105,6 +105,8 @@ Natural Language Ontology mapping for semantic structures in documents (generati
 some applied linguistic theory: Semantics Foundations, History and Methods (Klaus von Heusinger, Claudia Maienborn etc.); Complicated Methods of Logical Analysis Based on Simple Mathematics (Boris Kulik, Alexander Fridman); Language, Form, and Logic In Pursuit of Natural Logics Holy Grail (Peter Ludlow, Sašo Živanović); Yannis Haralambous - A Course in Natural Language Processing (2024, Springer); Studies in Linguistics and Philosophy,98 (editors: Stergios Chatzikyriakidis, Zhaohui Luo); [Studies in Computational Intelligence, 1081] Roussanka Loukanova, Peter LeFanu Lumsdaine, Reinhard Muskens - Logic and Algorithms in Computational Linguistics 2021 (LACompLing2021) (2023, Springer); In Contradiction A Study of the Transconsistent (Graham Priest); An Introduction to Lexical Semantics A Formal Approach to Word Meaning and its Composition (EunHee Lee) (Z-Library); Formal Semantics in Modern Type Theories (Stergios Chatzikyriakidis, Zhaohui Luo); Categories and Types
 in Logic, Language,and Physics: Essays Dedicated to Jim Lambek on the Occasion of His 90th Birthday; NLTK Essentials Build cool NLP and machine learning applications using NLTK and other Python libraries (Nitin Hardeniya)
 
+a general contextualization and review of linguistics within ai: Linguistics for the age of AI
+
 algorithms: Clever Algorithms Nature-Inspired Programming Recipes (Jason Brownlee)
 
 some more tools for knowledge organization: https://www.zettlr.com/ , https://github.com/ontologyportal/ , https://intlekt.io/ieml/
