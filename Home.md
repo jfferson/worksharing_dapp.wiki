@@ -111,7 +111,7 @@ algorithms: Clever Algorithms Nature-Inspired Programming Recipes (Jason Brownle
 
 some more tools for knowledge organization: https://www.zettlr.com/ , https://github.com/ontologyportal/ , https://intlekt.io/ieml/
 
-linguistic data: https://www.es.uzh.ch/en/Subsites/Projects/dbank.html ; https://www.ims.uni-stuttgart.de/en/research/resources/corpora/
+linguistic data: https://www.es.uzh.ch/en/Subsites/Projects/dbank.html ; https://www.ims.uni-stuttgart.de/en/research/resources/corpora/ ; https://github.com/ICARUS-tooling/icarus2-modeling-framework ; https://anc.org/data/masc/
 
 from those resources what follows is to relate searches and results with some goals, and provide some reasoning about it; providing ways of payment or accounting; providing secure personal identification as a basis for formalizing the economic activities on the platform; and running it without dependency on central servers or cloud infraestructure by relying on Public Ledger Technology, making it more open
 
