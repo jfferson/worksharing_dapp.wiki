@@ -42,7 +42,7 @@ AI useful for relating research according to utilized components: https://huggin
 
 GUI for designing langchain workflows: https://docs.langflow.org/
 
-alternative to langchain, for portability and simplicity: https://lmql.ai/
+alternative to langchain, for portability and simplicity: https://lmql.ai/ ; https://github.com/guestrin-lab/lotus ; https://github.com/guidance-ai/guidance
 
 for semantic chunking and some python bridge: https://github.com/jparkerweb/semantic-chunking ; https://github.com/denosaurs/deno_python
 
