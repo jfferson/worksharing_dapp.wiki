@@ -44,6 +44,8 @@ GUI for designing langchain workflows: https://docs.langflow.org/
 
 alternative to langchain, for portability and simplicity: https://lmql.ai/ ; https://github.com/guestrin-lab/lotus ; https://github.com/guidance-ai/guidance
 
+tool augmented reward model: https://github.com/ernie-research/Tool-Augmented-Reward-Model
+
 for semantic chunking: https://pypi.org/project/semchunk/ ; https://github.com/agamm/semantic-split
 
 for proof search in the Agda language and integrating prolog features within Agda itself: https://github.com/wenkokke/AutoInAgda and https://link.springer.com/chapter/10.1007/978-3-319-19797-5_14
