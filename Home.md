@@ -48,6 +48,8 @@ tool augmented reward model: https://github.com/ernie-research/Tool-Augmented-Re
 
 for semantic chunking: https://pypi.org/project/semchunk/ ; https://github.com/agamm/semantic-split
 
+more on information retrieval: https://github.com/terrier-org/pyterrier ; https://github.com/terrierteam/monoQA ; https://github.com/terrierteam/pyterrier_doc2query ; https://arxiv.org/html/2403.00784
+
 for proof search in the Agda language and integrating prolog features within Agda itself: https://github.com/wenkokke/AutoInAgda and https://link.springer.com/chapter/10.1007/978-3-319-19797-5_14
 
 integrating ATP on Agda: https://eprints.whiterose.ac.uk/43344/2/nasafm11_front.pdf
