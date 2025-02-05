@@ -38,6 +38,8 @@ on the issue of alignment: https://www.conjecture.dev/
 
 AI useful for open human computer interaction: https://github.com/joonspk-research/generative_agents
 
+some self hosted infraestructure alternative: https://github.com/coollabsio/coolify
+
 AI useful for relating research according to utilized components: https://huggingface.co/RJuro/SciNERTopic
 
 agentic research assistent: https://github.com/nickscamara/open-deep-research
