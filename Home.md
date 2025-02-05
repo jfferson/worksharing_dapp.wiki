@@ -40,6 +40,8 @@ AI useful for open human computer interaction: https://github.com/joonspk-resear
 
 AI useful for relating research according to utilized components: https://huggingface.co/RJuro/SciNERTopic
 
+agentic research assistent: https://github.com/nickscamara/open-deep-research
+
 GUI for designing langchain workflows: https://docs.langflow.org/
 
 alternative to langchain, for portability and simplicity: https://lmql.ai/ ; https://github.com/guestrin-lab/lotus ; https://github.com/guidance-ai/guidance
