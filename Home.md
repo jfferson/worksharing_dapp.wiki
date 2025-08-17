@@ -26,7 +26,7 @@ some ML infraestructure: https://github.com/huggingface/candle , https://juliapa
 
 public AI: https://stability.ai/
 
-for ai serving performance: https://github.com/LMCache/LMCache
+for ai serving performance: https://github.com/LMCache/LMCache https://arxiv.org/html/2501.12689v2
 
 foss online chatbot service: https://gpt-gm.h2o.ai/
 
