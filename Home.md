@@ -26,6 +26,8 @@ some ML infraestructure: https://github.com/huggingface/candle , https://juliapa
 
 public AI: https://stability.ai/
 
+for ai serving performance: https://github.com/LMCache/LMCache
+
 foss online chatbot service: https://gpt-gm.h2o.ai/
 
 a conversation I had with the h2o chatbot service about e-procurement: https://gpt-gm.h2o.ai/r/A7srQ8E
